@@ -1,0 +1,361 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2d3748;
+    color: white;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+section {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+a {
+    color: #2d3748;
+    text-decoration: none;
+    padding: 5px 10px;
+    background-color: #ffcc00;
+    border-radius: 5px;
+}
+
+.contact-section {
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #1a202c, #2d3748);
+    text-align: center;
+    color: white;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #ffcc00;
+}
+
+.contact-description {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+.contact-email {
+    display: inline-block;
+    font-size: 1.4rem;
+    color: #ffcc00;
+    text-decoration: none;
+    padding: 12px 25px;
+    border: 2px solid #ffcc00;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.contact-email:hover {
+    background-color: #ffcc00;
+    color: #1a202c;
+    transform: translateY(-3px);
+}
+
+footer {
+    background-color: #2d3748;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    width:100%;
+    bottom: 0;
+}
+.players-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.player-group {
+  background-color: #f5f5f5;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.player-group h4 {
+  margin-top: 0;
+  color: #2d3748;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+.player-card {
+  padding: 5px;
+  border-bottom: 1px dotted #ddd;
+}
+
+.player-card span {
+  display: inline-block;
+  width: 20px;
+  text-align: center;
+  background-color: #2d3748;
+  color: white;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.player-card strong {
+  font-weight: 600;
+}
+.coaching-staff {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.staff-member {
+    background-color: #f5f5f5;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.staff-member h4 {
+    margin-top: 0;
+    color: #2d3748;
+}
+
+.staff-member p {
+    margin: 5px 0;
+    color: #555;
+}
+.achievements-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.achievements-table th,
+.achievements-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.achievements-table th {
+    background-color: #2d3748;
+    color: white;
+}
+
+.achievements-table tr:hover {
+    background-color: #f5f5f5;
+}
+.header-center {
+  text-align: center;
+  padding: 30px 0;
+  background-color: #2d3748; 
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.club-name {
+  color: white;
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.modern-stadium {
+    padding: 60px 20px;
+    text-align: center;
+    background: #1a1a1a;
+    color: white;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #ffcc00;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.stat-item {
+    padding: 20px;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #ffcc00;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.stadium-summary {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.7;
+    font-size: 1.1rem;
+}
+#news {
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #1a202c, #2d3748);
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+
+#news h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #ffcc00;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+#news p {
+    text-align: center;
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-bottom: 40px;
+}
+
+#latest-matches,
+#upcoming-matches {
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+#latest-matches h3,
+#upcoming-matches h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: #ffcc00;
+    position: relative;
+}
+
+#latest-matches h3::after,
+#upcoming-matches h3::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: #ffcc00;
+}
+
+.match-list {
+    list-style: none;
+    padding: 0;
+}
+
+.match-list li {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px 25px;
+    margin-bottom: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.match-list li:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.match-list strong {
+    display: block;
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    color: white;
+}
+
+.match-list p {
+    margin: 6px 0;
+    font-size: 1rem;
+    opacity: 0.95;
+}
+
+
+#latest-matches .match-list p:first-of-type {
+    color: #90ee90; 
+    font-weight: bold;
+}
+
+
+#upcoming-matches .match-list p:first-of-type {
+    color: #87ceeb; 
+    font-weight: 500;
+}
+
+
+@media (max-width: 768px) {
+    #news {
+        padding: 30px 10px;
+    }
+
+    #news h2 {
+        font-size: 2rem;
+    }
+
+    #latest-matches,
+    #upcoming-matches {
+        margin: 30px auto;
+    }
+
+    .match-list li {
+        padding: 15px 20px;
+    }
+
+    .match-list strong {
+        font-size: 1.2rem;
+    }
+}
